@@ -3,7 +3,6 @@ Comments are lines in your code that do not get executed by the Lua interpreter.
 _Code_
 
     -- This is a line comment and ends on the next line.
-    
     --[[
     This is a block comment and 
     can exist on as many lines as it wants.
