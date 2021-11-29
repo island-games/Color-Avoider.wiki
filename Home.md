@@ -1,1 +1,1 @@
-This wiki functions as a tutorial to LPP-Vita and can be used as an introduction to programming fundamentals. 
+This wiki functions as a tutorial to LPP-Vita and can be used as an introduction to programming fundamentals.
